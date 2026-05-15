@@ -1,0 +1,26 @@
+# Relatórios gerados pelo k6 (artefatos de execução, não código-fonte)
+report.html
+suite-report.html
+*.html
+
+# Resultados em JSON gerados pelo handleSummary
+summary.json
+suite-summary.json
+*-summary.json
+
+# Variáveis de ambiente locais (nunca subir credenciais)
+.env
+.env.*
+
+# Dependências (caso use npm/node futuramente)
+node_modules/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
